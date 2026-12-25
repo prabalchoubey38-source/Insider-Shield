@@ -1,0 +1,6 @@
+employee_id,department,login_time,failed_login_attempts,files_accessed,files_downloaded,usb_connected,sensitive_data_copied,restricted_file_access
+T001,IT,2025-04-10 10:00:00,0,12,3,False,False,False
+T002,IT,2025-04-10 01:15:00,8,40,35,True,True,True
+T003,Finance,2025-04-10 13:30:00,6,22,9,False,False,False
+T004,Sales,2025-04-10 09:45:00,1,18,4,True,False,False
+T005,Sales,2025-04-10 23:50:00,0,70,38,False,False,False

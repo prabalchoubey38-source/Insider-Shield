@@ -1,0 +1,55 @@
+﻿alert_id,record_id,employee_id,department,alert_type,rule_id,description,severity,risk_points,activity_time,detected_at
+ALT-0001,2,EMP1002,Sales,Unusual Login Time,RULE 1,Login at 04:59 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-05 04:59:00,2026-11-30 08:13:47
+ALT-0002,3,EMP1003,R&D,Excessive File Downloads,RULE 3,65 files downloaded (rule: more than 30).,Medium,30,2025-03-10 11:07:18,2026-11-30 08:13:47
+ALT-0003,4,EMP1004,Operations,Excessive File Downloads,RULE 3,77 files downloaded (rule: more than 30).,Medium,30,2025-03-05 16:32:58,2026-11-30 08:13:47
+ALT-0004,4,EMP1004,Operations,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-05 16:32:58,2026-11-30 08:13:47
+ALT-0005,5,EMP1005,Operations,Multiple Failed Logins,RULE 2,10 failed login attempts (rule: more than 5).,Medium,25,2025-03-06 09:09:23,2026-11-30 08:13:47
+ALT-0006,7,EMP1007,IT,Excessive File Downloads,RULE 3,67 files downloaded (rule: more than 30).,Medium,30,2025-03-12 14:52:04,2026-11-30 08:13:47
+ALT-0007,8,EMP1008,HR,Multiple Failed Logins,RULE 2,10 failed login attempts (rule: more than 5).,Medium,25,2025-03-07 21:33:55,2026-11-30 08:13:47
+ALT-0008,9,EMP1009,Legal,Excessive File Downloads,RULE 3,50 files downloaded (rule: more than 30).,Medium,30,2025-03-10 16:28:57,2026-11-30 08:13:47
+ALT-0009,10,EMP1010,Finance,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-03 19:37:35,2026-11-30 08:13:47
+ALT-0010,12,EMP1012,Legal,Unusual Login Time,RULE 1,Login at 02:13 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-12 02:13:34,2026-11-30 08:13:47
+ALT-0011,13,EMP1013,Sales,Multiple Failed Logins,RULE 2,12 failed login attempts (rule: more than 5).,Medium,25,2025-03-11 09:12:06,2026-11-30 08:13:47
+ALT-0012,17,EMP1017,R&D,Unusual Login Time,RULE 1,Login at 04:05 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-03 04:05:59,2026-11-30 08:13:47
+ALT-0013,18,EMP1018,HR,Excessive File Downloads,RULE 3,56 files downloaded (rule: more than 30).,Medium,30,2025-03-11 10:00:24,2026-11-30 08:13:47
+ALT-0014,23,EMP1023,IT,Excessive File Downloads,RULE 3,33 files downloaded (rule: more than 30).,Medium,30,2025-03-11 10:42:37,2026-11-30 08:13:47
+ALT-0015,24,EMP1024,Finance,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-06 19:16:25,2026-11-30 08:13:47
+ALT-0016,27,EMP1027,Legal,Unusual Login Time,RULE 1,Login at 04:39 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-07 04:39:51,2026-11-30 08:13:47
+ALT-0017,30,EMP1030,Sales,Unusual Login Time,RULE 1,Login at 04:57 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-07 04:57:58,2026-11-30 08:13:47
+ALT-0018,49,EMP1049,Legal,Excessive File Downloads,RULE 3,61 files downloaded (rule: more than 30).,Medium,30,2025-03-04 17:18:32,2026-11-30 08:13:47
+ALT-0019,50,EMP1050,IT,Unusual Login Time,RULE 1,Login at 01:15 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-03 01:15:30,2026-11-30 08:13:47
+ALT-0020,50,EMP1050,IT,Multiple Failed Logins,RULE 2,7 failed login attempts (rule: more than 5).,Medium,25,2025-03-03 01:15:30,2026-11-30 08:13:47
+ALT-0021,54,EMP1054,Operations,Multiple Failed Logins,RULE 2,10 failed login attempts (rule: more than 5).,Medium,25,2025-03-10 09:48:57,2026-11-30 08:13:47
+ALT-0022,57,EMP1057,Finance,Multiple Failed Logins,RULE 2,7 failed login attempts (rule: more than 5).,Medium,25,2025-03-10 10:20:57,2026-11-30 08:13:47
+ALT-0023,57,EMP1057,Finance,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-10 10:20:57,2026-11-30 08:13:47
+ALT-0024,60,EMP1060,R&D,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-14 16:24:30,2026-11-30 08:13:47
+ALT-0025,76,EMP1076,Finance,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-14 16:51:58,2026-11-30 08:13:47
+ALT-0026,77,EMP1077,Legal,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-14 21:17:20,2026-11-30 08:13:47
+ALT-0027,78,EMP1078,Operations,Unusual Login Time,RULE 1,Login at 01:21 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-11 01:21:01,2026-11-30 08:13:47
+ALT-0028,78,EMP1078,Operations,Multiple Failed Logins,RULE 2,12 failed login attempts (rule: more than 5).,Medium,25,2025-03-11 01:21:01,2026-11-30 08:13:47
+ALT-0029,78,EMP1078,Operations,Excessive File Downloads,RULE 3,60 files downloaded (rule: more than 30).,Medium,30,2025-03-11 01:21:01,2026-11-30 08:13:47
+ALT-0030,78,EMP1078,Operations,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-11 01:21:01,2026-11-30 08:13:47
+ALT-0031,78,EMP1078,Operations,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-11 01:21:01,2026-11-30 08:13:47
+ALT-0032,79,EMP1079,Finance,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-07 18:21:17,2026-11-30 08:13:47
+ALT-0033,81,EMP1081,Sales,Unusual Login Time,RULE 1,Login at 03:05 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-03 03:05:18,2026-11-30 08:13:47
+ALT-0034,83,EMP1083,Legal,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-12 19:17:19,2026-11-30 08:13:47
+ALT-0035,86,EMP1086,IT,Excessive File Downloads,RULE 3,42 files downloaded (rule: more than 30).,Medium,30,2025-03-13 09:08:17,2026-11-30 08:13:47
+ALT-0036,86,EMP1086,IT,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-13 09:08:17,2026-11-30 08:13:47
+ALT-0037,87,EMP1087,HR,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-12 08:06:55,2026-11-30 08:13:47
+ALT-0038,89,EMP1089,Legal,Unusual Login Time,RULE 1,Login at 04:09 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-03 04:09:09,2026-11-30 08:13:47
+ALT-0039,89,EMP1089,Legal,Multiple Failed Logins,RULE 2,11 failed login attempts (rule: more than 5).,Medium,25,2025-03-03 04:09:09,2026-11-30 08:13:47
+ALT-0040,91,EMP1091,Sales,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-07 10:55:37,2026-11-30 08:13:47
+ALT-0041,92,EMP1092,IT,Multiple Failed Logins,RULE 2,11 failed login attempts (rule: more than 5).,Medium,25,2025-03-06 16:40:13,2026-11-30 08:13:47
+ALT-0042,93,EMP1093,IT,Unusual Login Time,RULE 1,Login at 04:00 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-05 04:00:26,2026-11-30 08:13:47
+ALT-0043,94,EMP1094,Finance,Multiple Failed Logins,RULE 2,7 failed login attempts (rule: more than 5).,Medium,25,2025-03-07 17:44:55,2026-11-30 08:13:47
+ALT-0044,97,EMP1097,Operations,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-07 09:28:07,2026-11-30 08:13:47
+ALT-0045,102,EMP1102,IT,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-12 09:22:26,2026-11-30 08:13:47
+ALT-0046,103,EMP1103,Finance,Unusual Login Time,RULE 1,Login at 02:52 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-11 02:52:48,2026-11-30 08:13:47
+ALT-0047,103,EMP1103,Finance,Excessive File Downloads,RULE 3,57 files downloaded (rule: more than 30).,Medium,30,2025-03-11 02:52:48,2026-11-30 08:13:47
+ALT-0048,103,EMP1103,Finance,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-11 02:52:48,2026-11-30 08:13:47
+ALT-0049,109,EMP1109,Legal,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-07 09:32:45,2026-11-30 08:13:47
+ALT-0050,110,EMP1110,HR,Multiple Failed Logins,RULE 2,10 failed login attempts (rule: more than 5).,Medium,25,2025-03-11 11:12:58,2026-11-30 08:13:47
+ALT-0051,112,EMP1112,R&D,USB Data Leakage,RULE 4,USB device connected and sensitive data copied - potential data leakage.,High,35,2025-03-14 19:37:42,2026-11-30 08:13:47
+ALT-0052,112,EMP1112,R&D,Restricted File Access,RULE 5,Attempted access to a restricted file - unauthorized access attempt.,High,35,2025-03-14 19:37:42,2026-11-30 08:13:47
+ALT-0053,117,EMP1117,R&D,Excessive File Downloads,RULE 3,40 files downloaded (rule: more than 30).,Medium,30,2025-03-05 17:04:30,2026-11-30 08:13:47
+ALT-0054,120,EMP1120,HR,Unusual Login Time,RULE 1,Login at 02:27 is inside the unusual-hours window (00:00 to 05:00).,Low,20,2025-03-04 02:27:06,2026-11-30 08:13:47

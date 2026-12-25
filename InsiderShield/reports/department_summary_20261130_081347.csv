@@ -1,0 +1,8 @@
+﻿department,employees,records,alerts,low_risk,medium_risk,high_risk,average_risk_score,highest_risk_score
+Finance,20,20,10,13,5,2,15.5,85
+Operations,18,18,10,13,3,2,13.9,100
+IT,16,16,9,10,5,1,15.6,65
+R&D,17,17,6,13,3,1,10.9,70
+HR,11,11,5,7,4,0,12.3,35
+Legal,24,24,9,18,6,0,10.4,45
+Sales,14,14,5,12,2,0,8.6,35

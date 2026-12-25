@@ -1,0 +1,9 @@
+employee_id,department,login_time,failed_login_attempts,files_accessed,files_downloaded,usb_connected,sensitive_data_copied,restricted_file_access
+U001,IT,2025-04-01 09:10:00,0,20,5,no,no,no
+U002,HR,2025-04-01 02:30:00,7,15,2,yes,yes,no
+U003,Finance,2025-04-01 11:00:00,1,60,45,no,no,yes
+U004,,2025-04-01 14:20:00,2,10,3,False,False,False
+U005,Sales,not-a-time,9,25,10,1,1,0
+U006,Legal,2025-04-02 03:05:00,abc,12,-4,yes,no,maybe
+U007,IT,2025-04-02 16:45:00,0,8,1,no,no,no
+,HR,2025-04-02 10:00:00,0,5,1,no,no,no

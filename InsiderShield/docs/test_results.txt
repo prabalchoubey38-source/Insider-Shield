@@ -1,0 +1,33 @@
+test_excessive_downloads_greater_than_thirty (test_detection.TestRules.test_excessive_downloads_greater_than_thirty) ... ok
+test_failed_logins_greater_than_five (test_detection.TestRules.test_failed_logins_greater_than_five) ... ok
+test_missing_login_time_is_not_flagged (test_detection.TestRules.test_missing_login_time_is_not_flagged) ... ok
+test_normal_activity_not_flagged (test_detection.TestRules.test_normal_activity_not_flagged) ... ok
+test_restricted_access (test_detection.TestRules.test_restricted_access) ... ok
+test_thresholds_are_configurable (test_detection.TestRules.test_thresholds_are_configurable) ... ok
+test_unusual_login_times (test_detection.TestRules.test_unusual_login_times) ... ok
+test_usb_needs_both_usb_and_sensitive_copy (test_detection.TestRules.test_usb_needs_both_usb_and_sensitive_copy) ... ok
+test_alert_count_equals_number_of_triggered_rules (test_detection.TestRunAnalysis.test_alert_count_equals_number_of_triggered_rules) ... ok
+test_alert_ids_are_unique (test_detection.TestRunAnalysis.test_alert_ids_are_unique) ... ok
+test_every_flag_matches_the_rule_condition (test_detection.TestRunAnalysis.test_every_flag_matches_the_rule_condition) ... ok
+test_normal_records_have_no_alerts (test_detection.TestRunAnalysis.test_normal_records_have_no_alerts) ... ok
+test_sample_dataset_is_labelled_synthetic (test_detection.TestRunAnalysis.test_sample_dataset_is_labelled_synthetic) ... ok
+test_boundaries (test_risk_scoring.TestCategory.test_boundaries) ... ok
+test_rule_counted_once_per_employee (test_risk_scoring.TestEmployeeSummary.test_rule_counted_once_per_employee) ... ok
+test_combination_adds_up (test_risk_scoring.TestScore.test_combination_adds_up) ... ok
+test_explanation_text (test_risk_scoring.TestScore.test_explanation_text) ... ok
+test_no_duplicate_scoring (test_risk_scoring.TestScore.test_no_duplicate_scoring) ... ok
+test_no_rules_is_zero (test_risk_scoring.TestScore.test_no_rules_is_zero) ... ok
+test_points_are_configurable (test_risk_scoring.TestScore.test_points_are_configurable) ... ok
+test_score_is_capped_at_100 (test_risk_scoring.TestScore.test_score_is_capped_at_100) ... ok
+test_single_rule_points (test_risk_scoring.TestScore.test_single_rule_points) ... ok
+test_empty_file_bytes (test_risk_scoring.TestValidation.test_empty_file_bytes) ... ok
+test_garbage_bytes_do_not_crash (test_risk_scoring.TestValidation.test_garbage_bytes_do_not_crash) ... ok
+test_messy_file_is_cleaned_with_warnings (test_risk_scoring.TestValidation.test_messy_file_is_cleaned_with_warnings) ... ok
+test_missing_columns_gives_error (test_risk_scoring.TestValidation.test_missing_columns_gives_error) ... ok
+test_reports_contain_real_results (test_risk_scoring.TestValidation.test_reports_contain_real_results) ... ok
+test_second_dataset_gives_different_results (test_risk_scoring.TestValidation.test_second_dataset_gives_different_results) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.250s
+
+OK
